@@ -1,5 +1,4 @@
-![Mohamed Ezzoghlami — Cloud Computing Engineer](./assets/github-banner.png)
-
+![Mohamed Ezzoghlami — Cloud Computing Engineer](./assets/mohamed-ezzoghlami-github-banner.png)
 <h2 align="center">Cloud Computing Engineer | Cloud & DevOps | Kubernetes | DevSecOps</h2>
 
 <p align="center">
