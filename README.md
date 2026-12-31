@@ -1,122 +1,135 @@
-# Mohamed Ezzoghlami
+![Mohamed Ezzoghlami — Cloud Computing Engineer](./assets/github-banner.png)
 
-### Cloud Computing Engineer | Cloud & DevOps | Kubernetes | DevSecOps
+<h2 align="center">Cloud Computing Engineer | Cloud & DevOps | Kubernetes | DevSecOps</h2>
 
-Building reliable, secure, and automated cloud-native infrastructure.
+<p align="center">
+  <a href="https://github.com/Ezzoghlami">GitHub</a> •
+  <a href="https://www.linkedin.com/in/mohamed-ezzoghlami-69a90a285/">LinkedIn</a> •
+  <a href="https://ezzoghlami.github.io/">Portfolio</a> •
+  <a href="mailto:zoghlamimohamed444@gmail.com">Email</a>
+</p>
 
-I'm a final-year Cloud Computing engineering student at **ESPRIT, Tunisia**, passionate about cloud infrastructure, Kubernetes, DevOps automation, and cloud security.
-
-My experience includes working with AWS EKS, infrastructure as code, GitOps workflows, CI/CD automation, observability, and Kubernetes security.
-
-I enjoy understanding complex infrastructure problems, designing practical solutions, and continuously improving the way applications are built, deployed, and operated.
-
----
-
-## Featured Engineering Projects
-
-### [PatchPilot](https://github.com/Ezzoghlami/patchpilot)
-**Kubernetes Vulnerability Detection & Automated Remediation**
-
-A Kubernetes-native security remediation system combining vulnerability intelligence, SBOM generation, image scanning, cryptographic signing, and GitOps.
-
-- Built a Python Kubernetes controller using Kopf.
-- Integrated Syft, Grype, Cosign, Argo CD, and Kyverno.
-- Prioritized vulnerabilities using CISA KEV and EPSS.
-- Implemented a remediation workflow with human-reviewed pull requests.
-- Demonstrated a reduction of P1 findings from 10 to 0 on the demo application.
-
-**Technologies:** Kubernetes · Python · Kopf · Syft · Grype · Cosign · Kyverno · Argo CD · Prometheus · Grafana
-
-### [Smartovate GitOps](https://github.com/Ezzoghlami/smartovate-gitops)
-**Multi-Environment Kubernetes Platform on AWS**
-
-DevOps internship project involving the deployment and operation of a microservices platform on AWS EKS.
-
-- Provisioned AWS infrastructure using Terraform.
-- Managed 7 Spring Boot microservices across development, staging, and production.
-- Automated 21 deployments using a single Argo CD ApplicationSet.
-- Implemented GitHub Actions CI/CD with AWS OIDC federation.
-- Integrated monitoring, logging, autoscaling, backup, and progressive delivery.
-- Applied Kubernetes security controls including RBAC, NetworkPolicies, IRSA, and mTLS.
-
-**Technologies:** AWS · EKS · Terraform · Docker · Kubernetes · Argo CD · GitHub Actions · Linkerd · Prometheus · Grafana · Loki
-
-### [PRISM](https://github.com/Ezzoghlami/Prism)
-**Hybrid Cloud Learning Management Platform**
-
-A hybrid-cloud platform combining private cloud infrastructure and public cloud services.
-
-- Deployed a Spring Boot backend on Kubernetes in OpenStack.
-- Hosted the Angular frontend on Azure.
-- Automated infrastructure configuration using Ansible.
-- Integrated MySQL and a chatbot with Retrieval-Augmented Generation (RAG).
-
-**Technologies:** OpenStack · Azure · Kubernetes · Ansible · Spring Boot · Angular · MySQL · RAG
+<p align="center"><i>Build. Automate. Secure. Observe. Improve.</i></p>
 
 ---
 
-## Technical Expertise
+## About Me
+
+I'm a final-year Cloud Computing engineering student at **ESPRIT, Tunisia**, passionate about cloud infrastructure, Kubernetes, DevOps automation and cloud security.
+
+I enjoy turning complex infrastructure challenges into reliable, scalable and secure solutions. My experience includes building Kubernetes platforms, implementing GitOps workflows, automating CI/CD pipelines and integrating security throughout the software delivery lifecycle.
+
+- ☁️ Cloud infrastructure and Kubernetes platforms
+- ⚙️ Infrastructure as Code and automation
+- 🔐 DevSecOps and software supply-chain security
+- 📊 Observability, reliability and incident analysis
+- 🎯 Seeking a **six-month PFE opportunity in Cloud / DevOps / DevSecOps — 2027**
+
+## Featured Projects
+
+### 1. PatchPilot — Kubernetes Vulnerability Remediation
+
+[View repository](https://github.com/Ezzoghlami/patchpilot)
+
+A Kubernetes-native security automation project designed to detect vulnerable container images, prioritise risks and propose safer image updates through a GitOps workflow.
+
+**Key capabilities**
+- SBOM generation using Syft.
+- Vulnerability scanning with Grype.
+- Risk prioritisation using CISA KEV and EPSS.
+- Keyless image signing with Cosign.
+- Human-reviewed remediation pull requests.
+- Policy enforcement with Kyverno.
+- Kubernetes operator developed with Python and Kopf.
+- Prometheus and Grafana observability.
+
+**Demonstration results:** P1 findings reduced from 10 to 0 in the tested demo application.
+
+`Kubernetes` `Python` `Syft` `Grype` `Cosign` `Kyverno` `Argo CD`
+
+### 2. Smartovate GitOps — Multi-Environment Kubernetes Platform
+
+[View repository](https://github.com/Ezzoghlami/smartovate-gitops)
+
+A cloud-native platform deployed on AWS EKS, designed to manage seven Spring Boot microservices across development, staging and production environments.
+
+**Key capabilities**
+- Infrastructure provisioning with Terraform.
+- GitHub Actions CI/CD using AWS OIDC.
+- Container delivery through Amazon ECR.
+- GitOps deployment with Argo CD ApplicationSet.
+- Progressive delivery with Argo Rollouts.
+- Monitoring and logging with Prometheus, Grafana and Loki.
+- Kubernetes security, autoscaling and backup strategies.
+
+**Platform scope:** 7 microservices, 3 environments and 21 deployments managed through a unified GitOps approach.
+
+`AWS` `EKS` `Terraform` `GitHub Actions` `Argo CD` `Prometheus`
+
+### 3. PRISM — Hybrid Cloud Learning Management Platform
+
+[View repository](https://github.com/Ezzoghlami/Prism)
+
+A hybrid-cloud LMS combining OpenStack and Microsoft Azure, with application services and AI-powered learning features.
+
+**Key technologies:** Spring Boot, Angular, MySQL, OpenStack, Azure, Ansible and RAG.
+
+---
+
+## Technical Skills
 
 | Domain | Technologies |
 |---|---|
-| Cloud Platforms | AWS, OpenStack, Microsoft Azure |
-| Containers & Orchestration | Docker, Kubernetes, Amazon EKS, Helm |
+| Cloud | AWS, OpenStack, Microsoft Azure |
+| Containers | Docker, Kubernetes, Amazon EKS, Helm |
 | Infrastructure as Code | Terraform, Ansible |
-| CI/CD & GitOps | GitHub Actions, OIDC, Jenkins, Argo CD, Argo Rollouts |
+| CI/CD & GitOps | GitHub Actions, Jenkins, Argo CD, Argo Rollouts |
 | DevSecOps | Trivy, Grype, Syft, Cosign, Kyverno |
 | Observability | Prometheus, Grafana, Loki, Alertmanager, CloudWatch |
 | Kubernetes Security | RBAC, IRSA, NetworkPolicies, External Secrets, TLS, mTLS |
-| Programming | Python, Java, Spring Boot, JavaScript, SQL |
-| AI & LLM | Ollama, RAG, LLM-powered incident analysis |
-| Systems | Linux, Bash, Git |
-
----
+| Development | Python, FastAPI, Java, Spring Boot, Angular, SQL |
+| Systems & Tools | Linux, Bash, Git |
+| AI & Automation | Ollama, RAG, Kubernetes incident analysis |
 
 ## Professional Experience
 
 **DevOps Intern — SMARTOVATE LTD**  
 *June – July 2026*
 
-Worked on an AWS EKS-based microservices platform, contributing to infrastructure provisioning, CI/CD automation, GitOps deployments, observability, security, and operational resilience.
+- Worked on an AWS EKS-based microservices platform.
+- Implemented infrastructure automation, CI/CD and GitOps workflows.
+- Contributed to observability, progressive delivery and Kubernetes security.
+- Investigated infrastructure and workload reliability issues.
 
 **Full-Stack Developer Intern — CNSS**  
 *Summer 2025*
 
-Developed an internal web application using Spring Boot, Angular, and Oracle.
+- Developed an internal web application using Spring Boot, Angular and Oracle.
+- Implemented application features, authentication and data filtering.
 
----
+## Certifications & Achievements
 
-## Certifications & Activities
-
-- AWS Skill Builder — Amazon EKS and Security Champion badges.
-- AWS Academy — Cloud Operations and Cloud Security Foundations.
-- IBM SkillsBuild — Cloud Computing Fundamentals.
-- Cisco — Network Security.
-- Hedera Certified Foundation (HCF).
-- Hedera Certified Developer Associate (HCDA).
-- IEEEXtreme 19.0 — 2025.
-- IEEE Student Branch Member.
-
----
-
-## Currently
-
-- Improving my expertise in Kubernetes, Cloud Infrastructure, and DevSecOps.
-- Building practical cloud-native engineering projects.
-- Exploring automation, platform engineering, and intelligent infrastructure operations.
-- Open to **Cloud / DevOps / DevSecOps PFE opportunities in 2027**.
+- AWS Academy — Cloud Operations
+- AWS Academy — Cloud Security Foundations
+- AWS EKS and Security Champion badges
+- IBM Cloud Computing Fundamentals
+- Cisco Network Security
+- Hedera Certified Foundation
+- Hedera Certified Developer Associate
+- IEEE Xtreme 19.0 participant
+- Selected project — Bal des Projets ESPRIT 2026
 
 ---
 
 ## Let's Connect
 
-I'm always interested in discussing cloud architecture, Kubernetes, automation, infrastructure security, and engineering challenges.
+I'm open to discussing Cloud Engineering, DevOps, Kubernetes, DevSecOps and cloud-native infrastructure opportunities.
 
-- **LinkedIn:** [Mohamed Ezzoghlami](https://linkedin.com/in/mohamed-ezzoghlami-69a90a285)
+- **LinkedIn:** [mohamed-ezzoghlami](https://www.linkedin.com/in/mohamed-ezzoghlami-69a90a285/)
+- **Portfolio:** [ezzoghlami.github.io](https://ezzoghlami.github.io/)
+- **GitHub:** [Ezzoghlami](https://github.com/Ezzoghlami)
 - **Email:** [zoghlamimohamed444@gmail.com](mailto:zoghlamimohamed444@gmail.com)
-- **Portfolio:** [ezzoghlami.github.io](https://ezzoghlami.github.io)
-- **GitHub:** [@Ezzoghlami](https://github.com/Ezzoghlami)
 
----
-
-*Build. Automate. Secure. Observe. Improve.*
+<p align="center">
+  <i>Open Source • Innovation • Cloud • A Better Tomorrow</i>
+</p>
